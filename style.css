@@ -1,0 +1,22 @@
+    body{
+     background-image: url(imagenes/tuli2Albany.jpg);
+background-size: cover;}
+#titulo {text-align: center; color: violet; 
+    border-style:solid ;
+    border-color: violet;
+    border-radius: 15px ;
+    border-width: 3px;
+}/*forma de ir acomodando y mejorando tu css*/
+.imagen-centrada{display: block;
+margin-left: auto;
+margin-right: auto;
+max-width: 100%;
+height: auto;}
+.texto2{text-align:center; color:  crimson;}
+/*text-aling sirve para centrar parrafos dentro
+html con el css, siempre y cuando especifiquemos
+lo necesario.*/
+.texto1 {text-align:center; color: maroon; }
+*.texto1, .texto2{font-size: 20px;}
+/*esto es para indicar que el texot de arriba
+es el tamano de las letras :)*/
